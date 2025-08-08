@@ -1,0 +1,9 @@
+<!doctype html><meta charset="utf-8">
+<title>Assinatura confirmada</title>
+<p>Voltando para o app...</p>
+<script>
+  // preserva query params que o MP envia (se houver)
+  const q = location.search || "";
+  // redireciona para o seu app local
+  location.replace("http://localhost:5173/pagamento/sucesso" + q);
+</script>
